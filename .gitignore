@@ -1,0 +1,13 @@
+*.o
+*.a
+*~
+\#*
+.#*
+*.so
+*.lo
+*.la
+*.pyc
+*.gex
+*.mod
+*.pod
+autom4te.cache
